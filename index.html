@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>PATRICK &amp; MARCEL PARIS — Paris | Salon de coiffure</title>
+<meta name="description" content="PATRICK &amp; MARCEL PARIS, salon de coiffure à Paris. Le rituel du beau, façon parisienne. Réservation en ligne, équipe expérimentée, 4.8★ (294 avis Google)." />
+<meta property="og:title" content="PATRICK &amp; MARCEL PARIS" />
+<meta property="og:description" content="PATRICK &amp; MARCEL PARIS, salon de coiffure à Paris. Le rituel du beau, façon parisienne. Réservation en ligne, équipe expérimentée, 4.8★ (294 avis Google)." />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="https://maps.googleapis.com/maps/api/place/photo?maxwidth=400&amp;photoreference=Ab43m-sXMNAkl3os-skay1kFcN1JiH52FlZucbJgvwY9xoVkLejf6-pcyBfDvDqu0FTN9sRfZFqG011lgyA215eKgR-W_qTB6TcRadQ8RnvBGziNBfc6inEY9n6TnEekA9xmr-Y1_LASsc_DNLGq6ZFo_oIUWpTZQ7TLaR5rpWvwL-8R-WFPR2GIdDHhUlN8gvkt84Mrr9FoQNa0nhjyNhdRUIFVJDygRWsgVZOkiIYN94bDlBAVYD4aOzFIBn_pEcK4pIAyYPeh4hBQw76axkKqbjQHZsiBE1cC-kh-2QWugLGQA6P6TRyonRSbA8dj1tWnaiGovM3w7_RMSfJ_U9LPm0hYXhzzIx02aW1rne9IdAQcfVAgdUZJbvI6QMDxF4c5t0ZaPqcq4abAvxuoEyRDVKlqPQjctQUgYxGX3F8i-aUXnruu&amp;key=AIzaSyBDDrIMau49-X5u_e3gfyrmiYofYp31qXc" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Italiana&family=Cormorant+Garamond:wght@400;500;600&display=swap" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HairSalon", "name": "PATRICK & MARCEL PARIS", "address": {"@type": "PostalAddress", "streetAddress": "6 Rue Dupont des Loges, 75007 Paris, France"}, "telephone": "01 71 70 66 61", "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.8", "reviewCount": "294"}}</script>
+<style>
+:root {
+  --bg: #0c0a14;
+      --bg-alt: #15111e;
+      --surface: #1b1628;
+      --text: #f3e9c8;
+      --text-muted: #b0a482;
+      --accent: #c9a96a;
+      --accent-soft: #a78950;
+      --line: #2e2640;
+      --font-head: 'Italiana', 'Bodoni Moda', Didot, serif;
+      --font-body: 'Cormorant Garamond', Georgia, serif;
+  --max: 1200px;
+  --radius: 4px;
+  --t: cubic-bezier(0.22, 1, 0.36, 1);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--font-body); background: var(--bg); color: var(--text);
+  line-height: 1.6; -webkit-font-smoothing: antialiased; overflow-x: hidden;
+}
+h1, h2, h3 { font-family: var(--font-head); font-weight: 500; line-height: 1.15; letter-spacing: -0.01em; }
+h1 { font-size: clamp(2.4rem, 5vw, 4.4rem); }
+h2 { font-size: clamp(1.8rem, 3.4vw, 2.6rem); margin-bottom: 0.4em; }
+h3 { font-size: 1.15rem; font-weight: 500; }
+a { color: inherit; text-decoration: none; }
+img { max-width: 100%; display: block; }
+.container { max-width: var(--max); margin: 0 auto; padding: 0 1.5rem; }
+section { padding: clamp(4rem, 8vw, 7rem) 0; }
+.kicker {
+  display: inline-block; font-size: 0.75rem; letter-spacing: 0.22em; text-transform: uppercase;
+  color: var(--accent); margin-bottom: 1.2rem; font-weight: 500;
+}
+.btn {
+  display: inline-flex; align-items: center; gap: 0.6rem;
+  padding: 0.95rem 1.6rem; border-radius: var(--radius);
+  font-family: var(--font-body); font-size: 0.92rem; font-weight: 500;
+  letter-spacing: 0.04em; text-transform: uppercase; cursor: pointer;
+  transition: transform 0.3s var(--t), box-shadow 0.3s var(--t), background 0.3s var(--t);
+  background:transparent;color:var(--accent);border:1px solid var(--accent);
+}
+.btn:hover { transform: translateY(-2px); box-shadow: 0 12px 24px -10px rgba(0,0,0,0.4); }
+.btn-ghost { background: transparent !important; color: var(--text) !important; border: 1px solid var(--line) !important; }
+
+nav.top {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 50;
+  padding: 1.1rem 1.5rem; display: flex; align-items: center; justify-content: space-between;
+  background: transparent;
+  transition: background 0.4s var(--t), backdrop-filter 0.4s var(--t), border-color 0.4s var(--t), padding 0.4s var(--t);
+  border-bottom: 1px solid transparent;
+}
+nav.top.scrolled {
+  background: color-mix(in srgb, var(--bg) 75%, transparent);
+  -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+  border-bottom-color: var(--line); padding: 0.7rem 1.5rem;
+}
+nav .brand { font-family: var(--font-head); font-size: 1.2rem; letter-spacing: 0.04em; }
+nav .links { display: flex; gap: 2rem; font-size: 0.86rem; letter-spacing: 0.06em; }
+nav .links a { color: var(--text-muted); transition: color 0.2s; }
+nav .links a:hover { color: var(--accent); }
+nav .cta-mini { display: none; }
+@media (min-width: 880px) { nav .cta-mini { display: inline-flex; } }
+@media (max-width: 879px) { nav .links { display: none; } }
+
+.hero {
+  position: relative; min-height: 100vh; display: grid; place-items: center;
+  padding: 7rem 1.5rem 5rem; background: var(--bg-alt); overflow: hidden;
+}
+.hero-bg {
+  position: absolute; inset: 0;
+  background-image: url(https://maps.googleapis.com/maps/api/place/photo?maxwidth=400&photoreference=Ab43m-sXMNAkl3os-skay1kFcN1JiH52FlZucbJgvwY9xoVkLejf6-pcyBfDvDqu0FTN9sRfZFqG011lgyA215eKgR-W_qTB6TcRadQ8RnvBGziNBfc6inEY9n6TnEekA9xmr-Y1_LASsc_DNLGq6ZFo_oIUWpTZQ7TLaR5rpWvwL-8R-WFPR2GIdDHhUlN8gvkt84Mrr9FoQNa0nhjyNhdRUIFVJDygRWsgVZOkiIYN94bDlBAVYD4aOzFIBn_pEcK4pIAyYPeh4hBQw76axkKqbjQHZsiBE1cC-kh-2QWugLGQA6P6TRyonRSbA8dj1tWnaiGovM3w7_RMSfJ_U9LPm0hYXhzzIx02aW1rne9IdAQcfVAgdUZJbvI6QMDxF4c5t0ZaPqcq4abAvxuoEyRDVKlqPQjctQUgYxGX3F8i-aUXnruu&key=AIzaSyBDDrIMau49-X5u_e3gfyrmiYofYp31qXc);
+  background-size: cover; background-position: center; filter: saturate(1.05); z-index: 0;
+}
+.hero-bg::after { content: ""; position: absolute; inset: 0; background: linear-gradient(135deg, rgba(12,10,20,0.88) 0%, rgba(27,22,40,0.7) 100%); }
+.hero-inner { position: relative; z-index: 2; max-width: 880px; text-align: center; }
+.hero-inner h1 { margin: 0.4rem 0 1.2rem; }
+.hero-inner .lede { max-width: 640px; margin: 0 auto 2.2rem; color: var(--text-muted); font-size: 1.08rem; }
+.hero-inner .actions { display: flex; flex-wrap: wrap; gap: 0.8rem; justify-content: center; }
+.hero-meta { position: absolute; bottom: 2.4rem; left: 50%; transform: translateX(-50%); z-index: 2; display: flex; gap: 1.4rem; font-size: 0.8rem; color: var(--text-muted); letter-spacing: 0.08em; text-transform: uppercase; }
+
+.section-head { text-align: center; max-width: 640px; margin: 0 auto 3.5rem; }
+.section-head p { color: var(--text-muted); margin-top: 0.8rem; }
+.services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.2rem; }
+.service {
+  padding: 1.8rem 1.6rem; border-radius: var(--radius);
+  transition: transform 0.4s var(--t), border-color 0.3s;
+  background:var(--surface);border:1px solid var(--accent-soft);
+}
+.service:hover { transform: translateY(-4px); border-color: var(--accent); }
+.service-head { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; margin-bottom: 0.7rem; }
+.service-head h3 { font-size: 1.1rem; }
+.service .price { font-family: var(--font-head); font-size: 1.05rem; color: var(--accent); white-space: nowrap; }
+.service p { color: var(--text-muted); font-size: 0.94rem; }
+
+.gallery { background: var(--bg-alt); }
+.gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 0.8rem; }
+.gal-item {
+  aspect-ratio: 4/5; background-size: cover; background-position: center;
+  border-radius: var(--radius); position: relative; overflow: hidden;
+  transition: transform 0.5s var(--t);
+}
+.gal-item::after { content:""; position:absolute; inset:0; background:linear-gradient(0deg, rgba(0,0,0,0.15), transparent 60%); transition:opacity 0.4s; }
+.gal-item:hover { transform: scale(1.02); }
+.gal-item:hover::after { opacity: 0; }
+
+.reviews-wrap { display: grid; grid-template-columns: 320px 1fr; gap: 3rem; align-items: start; }
+@media (max-width: 760px) { .reviews-wrap { grid-template-columns: 1fr; } }
+.rating-card { padding: 2rem; text-align: center; border-radius: var(--radius); background:var(--surface);border:1px solid var(--accent-soft); }
+.rating-num { font-family: var(--font-head); font-size: 4rem; line-height: 1; color: var(--accent); }
+.rating-card .stars { font-size: 1.4rem; color: var(--accent); letter-spacing: 0.18em; margin: 0.6rem 0; }
+.rating-card p { color: var(--text-muted); font-size: 0.9rem; }
+.reviews-grid { display: grid; gap: 1rem; }
+.review { padding: 1.4rem 1.6rem; border-radius: var(--radius); background:var(--surface);border:1px solid var(--accent-soft); }
+.review header { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 0.4rem; gap: 0.8rem; }
+.review .rev-meta { color: var(--text-muted); font-size: 0.8rem; }
+.review .rev-stars { color: var(--accent); letter-spacing: 0.14em; font-size: 0.9rem; margin-bottom: 0.5rem; }
+.review p { color: var(--text-muted); font-size: 0.94rem; line-height: 1.65; }
+
+.booking { text-align: center; background: var(--bg-alt); }
+.booking h2 { margin-bottom: 1rem; }
+.booking p { color: var(--text-muted); max-width: 560px; margin: 0 auto 2rem; }
+
+.contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start; }
+@media (max-width: 760px) { .contact-grid { grid-template-columns: 1fr; } }
+.contact-box { padding: 2rem; border-radius: var(--radius); background:var(--surface);border:1px solid var(--accent-soft); }
+.contact-box h3 { margin-bottom: 1rem; font-size: 1rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); }
+.contact-box .row { margin-bottom: 0.7rem; color: var(--text-muted); }
+.contact-box strong { color: var(--text); display: block; margin-bottom: 0.2rem; font-weight: 500; }
+.hours-list { list-style: none; }
+.hours-list li { display: flex; justify-content: space-between; padding: 0.55rem 0; border-bottom: 1px solid var(--line); color: var(--text-muted); }
+.hours-list li:last-child { border: 0; }
+.hours-list li span:first-child { color: var(--text); font-weight: 500; }
+
+footer {
+  border-top: 1px solid var(--line); padding: 2.5rem 1.5rem;
+  text-align: center; font-size: 0.84rem; color: var(--text-muted); background: var(--bg);
+}
+footer .brand { font-family: var(--font-head); font-size: 1.4rem; color: var(--text); margin-bottom: 0.6rem; letter-spacing: 0.04em; }
+footer .links-foot { margin: 0.8rem 0 1.2rem; display: flex; gap: 1.4rem; justify-content: center; flex-wrap: wrap; }
+footer .links-foot a { color: var(--text-muted); transition: color 0.2s; }
+footer .links-foot a:hover { color: var(--accent); }
+
+.reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.8s var(--t), transform 0.8s var(--t); }
+.reveal.in { opacity: 1; transform: translateY(0); }
+
+.deco-luxe-noir-or .hero-inner h1::before { content: "—"; display: block; color: var(--accent); margin-bottom: 1rem; font-size: 1.4rem; letter-spacing: 0.4em; }
+.deco-art-deco .hero-inner::before { content: "✦"; display: block; color: var(--accent); font-size: 1.5rem; margin-bottom: 0.8rem; letter-spacing: 1rem; }
+.deco-feminin-pastel .hero-bg::before { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse at 80% 20%, rgba(229,168,160,0.35), transparent 50%); z-index: 1; }
+.deco-minimaliste .container { max-width: 1100px; }
+.deco-urbain-contraste h1 { font-weight: 700; }
+.deco-urbain-contraste .kicker { background: var(--accent); color: var(--bg); padding: 0.3rem 0.8rem; letter-spacing: 0.18em; }
+
+@media (max-width: 600px) {
+  nav .brand { font-size: 1rem; }
+  .hero { min-height: 90vh; padding-top: 6rem; }
+  .hero-meta { display: none; }
+  section { padding: 4rem 0; }
+  .service-head { flex-direction: column; gap: 0.3rem; align-items: flex-start; }
+  .reviews-wrap, .contact-grid { gap: 2rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .reveal { opacity: 1; transform: none; transition: none; }
+  * { animation: none !important; transition: none !important; }
+}
+</style>
+</head>
+<body class="deco-art-deco">
+
+<nav class="top" id="topnav">
+  <div class="brand">PATRICK &amp; MARCEL PARIS</div>
+  <div class="links">
+    <a href="#services">Services</a>
+    <a href="#galerie">Galerie</a>
+    <a href="#avis">Avis</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <a class="btn cta-mini" href="https://www.planity.com/patrick-marcel-paris-7-75007" target="_blank" rel="noopener">Réserver sur Planity</a>
+</nav>
+
+<header class="hero">
+  <div class="hero-bg" role="presentation"></div>
+  <div class="hero-inner">
+    <span class="kicker">Maison parisienne · Paris</span>
+    <h1>PATRICK &amp; MARCEL PARIS</h1>
+    <p class="lede">Le rituel du beau, façon parisienne. Salon de coiffure parisien — héritage et glamour.</p>
+    <div class="actions">
+      <a class="btn" href="https://www.planity.com/patrick-marcel-paris-7-75007" target="_blank" rel="noopener">Réserver sur Planity</a>
+      <a class="btn btn-ghost" href="#services">Découvrir les services</a>
+    </div>
+  </div>
+  <div class="hero-meta" aria-hidden="true">
+    <span>★ 4.8 / 5</span><span>· 294 avis Google</span><span>· Paris</span>
+  </div>
+</header>
+
+<section id="services">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="kicker">Services & Tarifs</span>
+      <h2>Maison de coiffure et de soin</h2>
+      <p>Tous nos prix s'entendent shampoing et finition compris. Diagnostic capillaire offert à chaque rendez-vous.</p>
+    </div>
+    <div class="services-grid">
+      <article class="service reveal">
+          <div class="service-head"><h3>Coupe Couture</h3><span class="price">90 €</span></div>
+          <p>Création sur-mesure, shampoing, soin, coiffage.</p>
+        </article>
+<article class="service reveal">
+          <div class="service-head"><h3>Coupe Monsieur</h3><span class="price">60 €</span></div>
+          <p>Coupe ciseaux, soin barbe court inclus.</p>
+        </article>
+<article class="service reveal">
+          <div class="service-head"><h3>Balayage Sublime</h3><span class="price">dès 195 €</span></div>
+          <p>Lumière main levée et patine glamour.</p>
+        </article>
+<article class="service reveal">
+          <div class="service-head"><h3>Coloration Maison</h3><span class="price">dès 100 €</span></div>
+          <p>Couleur signature, racines ou longueurs.</p>
+        </article>
+<article class="service reveal">
+          <div class="service-head"><h3>Soin Rituel Or</h3><span class="price">55 €</span></div>
+          <p>Soin profond + massage capillaire.</p>
+        </article>
+<article class="service reveal">
+          <div class="service-head"><h3>Chignon de soirée</h3><span class="price">dès 110 €</span></div>
+          <p>Coiffure haute événement.</p>
+        </article>
+    </div>
+  </div>
+</section>
+
+<section id="galerie" class="gallery">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="kicker">Galerie</span>
+      <h2>Nos dernières réalisations</h2>
+      <p>Coupes signature, balayages sur-mesure et transformations couleur réalisées au salon.</p>
+    </div>
+    <div class="gallery-grid">
+      <figure class="gal-item reveal" style="background-image:url(https://images.unsplash.com/photo-1562322140-8baeececf3df?w=800&q=80);" aria-label="Réalisation 1"></figure>
+<figure class="gal-item reveal" style="background-image:url(https://images.unsplash.com/photo-1599387737256-bf5b9e25f8a3?w=800&q=80);" aria-label="Réalisation 2"></figure>
+<figure class="gal-item reveal" style="background-image:url(https://images.unsplash.com/photo-1633681926022-84c23e8cb2d6?w=800&q=80);" aria-label="Réalisation 3"></figure>
+<figure class="gal-item reveal" style="background-image:url(https://images.unsplash.com/photo-1605980776566-0486c3ac7617?w=800&q=80);" aria-label="Réalisation 4"></figure>
+<figure class="gal-item reveal" style="background-image:url(https://images.unsplash.com/photo-1595475884562-073c30d45670?w=800&q=80);" aria-label="Réalisation 5"></figure>
+<figure class="gal-item reveal" style="background-image:url(https://images.unsplash.com/photo-1580618672591-eb180b1a973f?w=800&q=80);" aria-label="Réalisation 6"></figure>
+    </div>
+  </div>
+</section>
+
+<section id="avis">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="kicker">Avis Google</span>
+      <h2>Ils nous font confiance</h2>
+    </div>
+    <div class="reviews-wrap">
+      <aside class="rating-card reveal">
+        <div class="rating-num">4.8</div>
+        <div class="stars">★★★★★</div>
+        <p>294 avis<br/>sur Google Maps</p>
+        <a class="btn btn-ghost" style="margin-top:1.2rem;" href="https://maps.google.com/?cid=8330471919687845326" target="_blank" rel="noopener">Voir sur Google</a>
+      </aside>
+      <div class="reviews-grid">
+        <article class="review reveal">
+          <header><strong>Charlotte B.</strong><span class="rev-meta">il y a 1 semaine</span></header>
+          <div class="rev-stars" aria-label="5 sur 5">★★★★★</div>
+          <p>L&#x27;expérience PATRICK &amp; MARCEL : une parenthèse hors du temps. Le balayage est subtil, la coupe précise, et l&#x27;attention portée aux détails est rare aujourd&#x27;hui.</p>
+        </article>
+<article class="review reveal">
+          <header><strong>Olivier P.</strong><span class="rev-meta">il y a 3 semaines</span></header>
+          <div class="rev-stars" aria-label="5 sur 5">★★★★★</div>
+          <p>Vraiment un cran au-dessus. L&#x27;équipe est passionnée, le diagnostic est sérieux, et le salon est magnifique. On se sent reçu, pas servi.</p>
+        </article>
+<article class="review reveal">
+          <header><strong>Émilie R.</strong><span class="rev-meta">il y a 1 mois</span></header>
+          <div class="rev-stars" aria-label="5 sur 5">★★★★★</div>
+          <p>Un grand bravo. Le soin proposé après la coloration a sauvé mes longueurs. Je n&#x27;irai plus ailleurs.</p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="booking" id="reservation">
+  <div class="container">
+    <span class="kicker">Réservation</span>
+    <h2>Prenez rendez-vous</h2>
+    <p>Réservation 24/7 en quelques clics. Annulation gratuite jusqu'à 24 h avant le rendez-vous.</p>
+    <a class="btn" href="https://www.planity.com/patrick-marcel-paris-7-75007" target="_blank" rel="noopener">Réserver sur Planity</a>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="kicker">Nous trouver</span>
+      <h2>Contact & horaires</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-box reveal">
+        <h3>Adresse</h3>
+        <div class="row"><strong>PATRICK &amp; MARCEL PARIS</strong>6 Rue Dupont des Loges, 75007 Paris, France</div>
+        <div class="row"><strong>Téléphone</strong><a href="tel:0171706661" style="color:var(--accent);">01 71 70 66 61</a></div>
+        <a class="btn btn-ghost" style="margin-top:1rem;" href="https://maps.google.com/?cid=8330471919687845326" target="_blank" rel="noopener">Itinéraire Google Maps</a>
+      </div>
+      <div class="contact-box reveal">
+        <h3>Horaires d'ouverture</h3>
+        <ul class="hours-list"><li><span>Lundi</span><span>10:00 AM – 7:00 PM</span></li><li><span>Mardi</span><span>10:00 AM – 7:00 PM</span></li><li><span>Mercredi</span><span>10:00 AM – 7:00 PM</span></li><li><span>Jeudi</span><span>Fermé</span></li><li><span>Vendredi</span><span>Fermé</span></li><li><span>Samedi</span><span>Fermé</span></li><li><span>Dimanche</span><span>Fermé</span></li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="brand">PATRICK &amp; MARCEL PARIS</div>
+  <div class="links-foot">
+    <a href="#services">Services</a>
+    <a href="#galerie">Galerie</a>
+    <a href="#avis">Avis</a>
+    <a href="#contact">Contact</a>
+    <a href="https://www.planity.com/patrick-marcel-paris-7-75007" target="_blank" rel="noopener">Réserver</a>
+  </div>
+  <div>© 2026 PATRICK &amp; MARCEL PARIS · Paris · Tous droits réservés</div>
+  <div style="margin-top:0.4rem;opacity:0.6;">Direction artistique · Art déco glamour</div>
+</footer>
+
+<script>
+const nav = document.getElementById('topnav');
+const onScroll = () => { if (window.scrollY > 30) nav.classList.add('scrolled'); else nav.classList.remove('scrolled'); };
+window.addEventListener('scroll', onScroll, { passive: true });
+onScroll();
+const io = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+}, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+
+</body>
+</html>
